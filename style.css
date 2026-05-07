@@ -1,0 +1,81 @@
+/* body{
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #000;
+}
+.container{
+    text-align: center;
+}
+.heart{
+      width: 120px;
+  animation: heartbeat 1s infinite ease-in-out;
+}
+@keyframes heartbeat {
+  0% {
+    transform: scale(1) translateY(0);
+  }
+  25% {
+    transform: scale(1.2) translateY(-10px);
+  }
+  50% {
+    transform: scale(1) translateY(0);
+  }
+  75% {
+    transform: scale(1.2) translateY(-10px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+} */
+ body {
+  background: black;
+  overflow: hidden;
+}
+ .container {
+  position: absolute;
+  top: 50%;
+  left: -100px;
+  animation: move 6s linear infinite;
+}
+.container img {
+  width: 100px;
+}
+@keyframes move {
+  0% {
+    left: -100px;
+    transform: translate(0);
+  }
+  10% {
+    transform: translateY(-160px);
+  }
+  20% {
+    transform: translateY(0);
+  }
+30% {
+    transform: translateY(130px);
+  }
+  40%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-140px);
+  }
+  60%{
+    transform: translateY(0);
+  }
+  70%{
+    transform: translateY(140px);
+  }
+  80%{
+    transform: translateY(0);
+  }
+  90%{
+    transform: translateY(-190px);
+  }
+  100% {
+    left: 100%;
+    transform: translateY(0);
+  }
+}
